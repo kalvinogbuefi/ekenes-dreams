@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact - A Director's Vision</title>
+<meta name="description" content="Get in touch with Ekene's Dreams.">
+<link rel="canonical" href="https://ekenesdreams.studio/contact/">
+<meta property="og:title" content="Contact - A Director's Vision">
+<meta property="og:description" content="Get in touch with Ekene's Dreams.">
+<meta property="og:image" content="https://ekenesdreams.studio/images/field-1920.jpg">
+<link rel="icon" href="../images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Merriweather:ital,wght@0,400;0,700;0,900;1,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="logo" href="../"><img src="../images/logo-small.png" alt="Ekene's Dreams home" width="300" height="169"></a>
+  <div class="tag"><a href="../">A Director's Vision</a><p>Capturing Stories Through Film</p></div>
+  <button class="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+  <nav id="menu" aria-label="Main">
+    <ul>
+      <li><a href="../about/">About</a></li>
+      <li><a href="../portfolio/">Portfolio</a></li>
+      <li><a href="../news/">News</a></li>
+      <li><a href="../contact/" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div class="heads">
+    <h1>Contact</h1>
+    <div>
+      <h2>Let’s Connect</h2>
+      <a class="insta" href="https://www.instagram.com/ekenesdreams/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6"/></svg></a>
+    </div>
+  </div>
+  <form id="message">
+    <fieldset>
+      <legend>Name <i>*</i></legend>
+      <div><input id="first" autocomplete="given-name" required><label for="first">First</label></div>
+      <div><input id="last" autocomplete="family-name" required><label for="last">Last</label></div>
+    </fieldset>
+    <label for="email">Email <i>*</i></label>
+    <input id="email" type="email" autocomplete="email" required>
+    <label for="comment">Comment or Message</label>
+    <textarea id="comment"></textarea>
+    <button>Submit</button>
+    <p>Submit opens this message in your email app. You can also write to <a href="mailto:kalvin@ekenesdreams.studio">kalvin@ekenesdreams.studio</a>.</p>
+  </form>
+</main>
+<script>
+document.querySelector('.toggle').onclick=function(){
+  this.setAttribute('aria-expanded',document.querySelector('.bar').classList.toggle('open'));
+};
+document.getElementById('message').onsubmit=function(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim(), name=v('first')+' '+v('last');
+  location.href='mailto:kalvin@ekenesdreams.studio?subject='+encodeURIComponent('Website message from '+name)+
+    '&body='+encodeURIComponent(v('comment')+'\n\n'+name+'\n'+v('email'));
+};
+</script>
+</body>
+</html>

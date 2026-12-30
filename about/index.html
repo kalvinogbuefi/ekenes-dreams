@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About - A Director's Vision</title>
+<meta name="description" content="The mission of Ekene's Dreams and the filmmaker behind it, Kalvin Ogbuefi.">
+<link rel="canonical" href="https://ekenesdreams.studio/about/">
+<meta property="og:title" content="About - A Director's Vision">
+<meta property="og:description" content="The mission of Ekene's Dreams and the filmmaker behind it, Kalvin Ogbuefi.">
+<meta property="og:image" content="https://ekenesdreams.studio/images/field-1920.jpg">
+<link rel="icon" href="../images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Merriweather:ital,wght@0,400;0,700;0,900;1,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="logo" href="../"><img src="../images/logo-small.png" alt="Ekene's Dreams home" width="300" height="169"></a>
+  <div class="tag"><a href="../">A Director's Vision</a><p>Capturing Stories Through Film</p></div>
+  <button class="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+  <nav id="menu" aria-label="Main">
+    <ul>
+      <li><a href="../about/" aria-current="page">About</a></li>
+      <li><a href="../portfolio/">Portfolio</a></li>
+      <li><a href="../news/">News</a></li>
+      <li><a href="../contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div class="about">
+    <div>
+      <h1><em>The mission of Ekene’s Dreams is to create films aimed at showing people and circumstances within life and society</em> as they are.</h1>
+      <p>Similar to looking into a mirror and embracing the full picture of what you see—both the good and the bad. The story is there.</p>
+      <p>Whether drama, sci-fi or even psychological thriller, our goal is to provide a convincing product that satisfies viewers with meaningful stories that help connect us to ourselves.</p>
+      <p>A Data Scientist researcher by training, Kalvin has always had a passion for filmmaking and storytelling. He makes his directorial debut through his short <em>Last Infantry</em>, a war drama film centered around the relationship between a soldier and a lost child.</p>
+    </div>
+    <figure>
+      <img src="../images/kalvin.jpg" width="574" height="924" alt="Kalvin Ogbuefi in a bucket hat and an Ekene's Dreams T-shirt">
+      <figcaption><strong>Kalvin Ogbuefi</strong><span><em>Writer – Director – Founder</em> (Ekene’s Dreams)</span></figcaption>
+    </figure>
+  </div>
+</main>
+<script>
+document.querySelector('.toggle').onclick=function(){
+  this.setAttribute('aria-expanded',document.querySelector('.bar').classList.toggle('open'));
+};
+</script>
+</body>
+</html>
